@@ -1,149 +1,378 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-BR" data-lang="pt" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - Cristiano Lima</title>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
-        integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap">
-
-    <link rel="stylesheet" href="assets/css/global.css">
-    <link rel="stylesheet" href="assets/css/header.css">
-    <link rel="stylesheet" href="assets/css/acordeon.css">
-    <link rel="stylesheet" href="assets/css/languages.css">
-    <link rel="stylesheet" href="assets/css/resumo.css">
-    <link rel="stylesheet" href="assets/css/portfolio.css">
-    <link rel="stylesheet" href="assets/css/experience.css">
-    <link rel="stylesheet" href="assets/css/skills.css">
-    <link rel="stylesheet" href="assets/css/footer.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristiano Lima · Contábil e Fiscal</title>
+<meta name="description" content="Portfólio de Cristiano Lima — Assistente Contábil com foco fiscal e tributário: apuração de ICMS, ISS, PIS/COFINS, IRPJ/CSLL, SPED e obrigações acessórias, Reforma Tributária (IBS/CBS), Excel VBA, Power BI, SQL e IA.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://4criso.github.io/Cristiano/">
+<meta property="og:title" content="Cristiano Lima · Contábil e Fiscal">
+<meta property="og:description" content="Assistente Contábil · Fiscal e Tributário. Auditoria (PwC), contabilidade industrial (Dräger) e fiscal em multinacional SaaS (Infios). Reforma Tributária (IBS/CBS) e automação com dados e IA.">
+<link rel="canonical" href="https://4criso.github.io/Cristiano/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=2">
+<meta name="theme-color" content="#0f0f13">
+<script>try{var t=localStorage.getItem('cl-theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
-
 <body>
-    <main class="main">
-        <header class="header">
-            <div class="lang-switch">
-                <button type="button" class="lang-current" id="lang-toggle" aria-haspopup="true" aria-expanded="false">
-                    <span class="lang-icon">🌐</span>
-                    <img id="lang-current-flag" src="assets/img/icons/flags/br.svg" alt="">
-                    <span id="lang-current-label">pt</span>
-                    <span class="lang-caret">▾</span>
-                </button>
-                <ul class="lang-menu" id="lang-menu">
-                    <li><button type="button" data-lang="pt"><img src="assets/img/icons/flags/br.svg" alt="">pt</button></li>
-                    <li><button type="button" data-lang="en"><img src="assets/img/icons/flags/us.svg" alt="">en</button></li>
-                </ul>
-            </div>
 
-            <img src="assets/img/my-photo.png" alt="Foto de Perfil" class="photo" id="profile.photo">
+<div id="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#inicio" class="mark" aria-label="Início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" fill="none" stroke="currentColor" stroke-width="2.2"/><text x="20" y="24.5" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="12" fill="currentColor">CL</text></svg>
+      <span class="mark-t">Cristiano Lima</span>
+    </a>
+    <nav id="nav" class="desk-nav"><span class="ind" aria-hidden="true"></span>
+      <a href="#sobre"><span lang="pt">Sobre</span><span lang="en">About</span></a>
+      <a href="#competencias"><span lang="pt">Competências</span><span lang="en">Skills</span></a>
+      <a href="#reforma"><span lang="pt">Reforma</span><span lang="en">Tax reform</span></a>
+      <a href="#trajetoria"><span lang="pt">Trajetória</span><span lang="en">Background</span></a>
+      <a href="#contato"><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+    </nav>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+    </button>
+    <button id="langBtn" class="lang" type="button" aria-label="Mudar idioma / Change language">
+      <span class="on-pt">PT</span><span class="sep">/</span><span class="on-en">EN</span>
+    </button>
+    <button id="menuBtn" class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-            <h1 class="title">
-                <span id="i18n.greeting">Olá, eu sou</span> <br><span id="profile.name">Carregando...</span>
-            </h1>
+<main>
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="tag mono"><span class="dot"></span><span lang="pt">Fiscal · Contábil · Reforma Tributária</span><span lang="en">Tax · Accounting · Tax Reform</span></p>
+      <h1>Cristiano <span class="grad">Lima</span></h1>
+      <p class="role">
+        <span lang="pt">Assistente Contábil · Fiscal e Tributário</span>
+        <span lang="en">Accounting Assistant · Tax &amp; Compliance</span>
+      </p>
+      <p class="typer mono"><span class="pre">&gt;</span> <span id="typer"></span><span class="caret"></span></p>
+      <div class="cta">
+        <a class="btn" href="#contato"><span lang="pt">Entrar em contato</span><span lang="en">Get in touch</span></a>
+        <a class="btn ghost" href="assets/docs/CV_Cristiano_Lima_PT.pdf" target="_blank" rel="noopener" lang="pt">Currículo (PDF)</a>
+        <a class="btn ghost" href="assets/docs/CV_Cristiano_Lima_EN.pdf" target="_blank" rel="noopener" lang="en">Résumé (PDF)</a>
+      </div>
+    </div>
+    <figure class="hero-fig" id="tilt">
+      <div class="fig-top mono"><span class="live"></span><span lang="pt">Apuração mensal · em andamento</span><span lang="en">Monthly tax assessment · running</span></div>
+      <svg id="heroChart" viewBox="0 0 340 210" aria-hidden="true"></svg>
+      <div class="fig-read mono">
+        <div><small lang="pt">mês</small><small lang="en">month</small><b id="rT">—</b></div>
+        <div><small lang="pt">saldo</small><small lang="en">balance</small><b id="rS">0</b><small>R$ mil</small></div>
+        <div><small>status</small><b id="rP" class="phase">—</b></div>
+      </div>
+      <figcaption class="mono small"><span lang="pt">débitos × créditos · valores ilustrativos</span><span lang="en">debits × credits · illustrative values</span></figcaption>
+    </figure>
+  </div>
+</section>
 
-            <div class="information">
-                <p class="job" id="profile.job">Carregando...</p>
-                <p class="location" id="profile.location">Carregando...</p>
-                <p class="phone">
-                    <a href="https://wa.me/5511962442288" target="_blank" id="profile.phone">Carregando...</a>
-                </p>
-                <p class="email">
-                    <a href="mailto:ex@mail.com" id="profile.email">carregando@mail.com</a>
-                </p>
-                <p class="linkedin">
-                    <a href="https://www.linkedin.com/in/cristiano-lima-5b67b930b/" target="_blank" id="profile.linkedin">carregando Linkedin...</a>
-                </p>
-            </div>
-        </header>
+<!-- NUMBERS -->
+<section class="strip">
+  <div class="bubbles digits" id="bubbles" aria-hidden="true"></div>
+  <div class="wrap strip-in">
+    <div><b class="mono">+<span class="count" data-to="10">0</span></b><span lang="pt">anos entre auditoria, contábil e fiscal</span><span lang="en">years across audit, accounting and tax</span></div>
+    <div><b class="mono"><span class="count" data-to="6">0</span></b><span lang="pt">tributos apurados na rotina</span><span lang="en">taxes assessed in daily work</span></div>
+    <div><b class="mono"><span class="count" data-to="5">0</span></b><span lang="pt">ERPs utilizados</span><span lang="en">ERP systems used</span></div>
+    <div><b class="mono">IBS · CBS</b><span lang="pt">pós em Reforma Tributária</span><span lang="en">Tax Reform postgraduate</span></div>
+  </div>
+</section>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2 id="i18n.title.resumo">Resumo de qualificações</h2>
-            </button>
+<!-- ABOUT -->
+<section id="sobre" class="sec">
+  <div class="wrap two">
+    <div class="about-side">
+    <h2 class="sec-h reveal"><span class="num mono">01</span><span lang="pt">Sobre</span><span lang="en">About</span></h2>
+    <figure class="ledger reveal" id="ledger" aria-hidden="true">
+      <div class="lg-head mono"><span lang="pt">Razonete · Caixa</span><span lang="en">T-account · Cash</span></div>
+      <div class="lg-cols">
+        <div class="lg-col"><span class="lg-t mono">D</span><ul id="lgD"></ul></div>
+        <div class="lg-col"><span class="lg-t mono">C</span><ul id="lgC"></ul></div>
+      </div>
+      <div class="lg-tot mono"><span id="lgTD">0</span><span id="lgTC">0</span></div>
+      <div class="lg-ok mono" id="lgOk"><span lang="pt">Diferença: R$ 0,00</span><span lang="en">Difference: R$ 0.00</span> ✓</div>
+    </figure>
+  </div>
+    <div class="prose reveal">
+      <p lang="pt">Sou Assistente Contábil com mais de 10 anos de trajetória entre auditoria externa (PwC), contabilidade industrial (Dräger) e a área fiscal de uma multinacional de software (Infios, grupo Körber).</p>
+      <p lang="en">I am an Accounting Assistant with over 10 years across external audit (PwC), industrial accounting (Dräger) and the tax function of a multinational software company (Infios, Körber Group).</p>
+      <p lang="pt">Hoje sou o ponto de suporte fiscal interno da operação brasileira: apuro ICMS, ISS, PIS, COFINS, IRPJ e CSLL, preparo SPED Fiscal, EFD-Reinf, DCTF e DIRF e cuido das conciliações e do calendário fiscal.</p>
+      <p lang="en">Today I am the in-house tax point of contact for the Brazilian operation: I assess ICMS, ISS, PIS, COFINS, IRPJ and CSLL, prepare SPED Fiscal, EFD-Reinf, DCTF and DIRF filings, and handle reconciliations and the tax calendar.</p>
+      <p lang="pt">Uso Excel VBA, Power BI, SQL, Python e IA generativa (Claude) para automatizar rotinas e transformar dados em relatórios. Estou concluindo a pós-graduação em Reforma Tributária e começo Ciências Contábeis em 2027, com o objetivo de atuar como Analista Contábil e Fiscal.</p>
+      <p lang="en">I use Excel VBA, Power BI, SQL, Python and generative AI (Claude) to automate routines and turn data into reports. I am finishing a postgraduate program in Brazilian Tax Reform and start a bachelor's in Accounting in 2027, aiming to work as an Accounting and Tax Analyst.</p>
+    </div>
+  </div>
+</section>
 
-            <div class="content">
-                <ul class="resumo" id="profile.resumo">
-                    <li>Carregando...</li>
-                </ul>
-            </div>
-        </section>
+<!-- SKILLS -->
+<section id="competencias" class="sec alt">
+  <div class="wrap">
+    <h2 class="sec-h reveal"><span class="num mono">02</span><span lang="pt">Competências</span><span lang="en">Skills</span></h2>
+    <div class="cards stagger">
+      <article class="card reveal spot">
+        <div class="card-head"><div class="el"><span class="z mono">01</span><svg class="ic ic-tx" viewBox="0 0 32 32"><circle class="ring" cx="16" cy="16" r="13"/><path d="M11 21 21 11"/><circle cx="11.5" cy="11.5" r="2.3"/><circle cx="20.5" cy="20.5" r="2.3"/></svg></div><h3><span lang="pt">Tributos</span><span lang="en">Taxes</span></h3></div>
+        <ul class="chips" lang="pt"><li>ICMS / DIFAL</li><li>ISS</li><li>PIS / COFINS</li><li>IRPJ / CSLL</li><li>Reforma Tributária (IBS / CBS)</li><li>Imposto Seletivo</li></ul>
+        <ul class="chips" lang="en"><li>ICMS / DIFAL (state VAT)</li><li>ISS (service tax)</li><li>PIS / COFINS</li><li>IRPJ / CSLL (income taxes)</li><li>Tax Reform (IBS / CBS)</li><li>Selective Tax</li></ul>
+      </article>
+      <article class="card reveal spot">
+        <div class="card-head"><div class="el"><span class="z mono">02</span><svg class="ic ic-ob" viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="3"/><path class="ck c1" d="M11 11.5l2 2 4-4"/><path class="ck c2" d="M11 18.5l2 2 4-4"/><path d="M19.5 12h2M19.5 19h2"/></svg></div><h3><span lang="pt">Obrigações acessórias</span><span lang="en">Statutory filings</span></h3></div>
+        <ul class="chips" lang="pt"><li>SPED Fiscal</li><li>SPED Contribuições</li><li>EFD-Reinf</li><li>DCTF</li><li>DIRF</li><li>Calendário fiscal</li><li>NF-e · NFS-e · CT-e</li></ul>
+        <ul class="chips" lang="en"><li>SPED Fiscal</li><li>SPED Contribuições</li><li>EFD-Reinf</li><li>DCTF</li><li>DIRF</li><li>Tax calendar</li><li>E-invoices (NF-e · NFS-e · CT-e)</li></ul>
+      </article>
+      <article class="card reveal spot">
+        <div class="card-head"><div class="el"><span class="z mono">03</span><svg class="ic ic-ct" viewBox="0 0 32 32"><path d="M16 5v22M10 27h12"/><g class="beam"><path d="M6 10h20"/><path d="M6 10l-3 7h6zM26 10l-3 7h6z"/></g><circle cx="16" cy="6" r="1.6"/></svg></div><h3><span lang="pt">Contabilidade</span><span lang="en">Accounting</span></h3></div>
+        <ul class="chips" lang="pt"><li>Conciliações contábeis e bancárias</li><li>Lançamentos e classificação</li><li>Fechamento mensal</li><li>Intercompany e rateios</li><li>Gestão de passivos</li><li>Auditoria externa</li><li>Testes de controle</li></ul>
+        <ul class="chips" lang="en"><li>Account &amp; bank reconciliations</li><li>Journal entries &amp; classification</li><li>Month-end close</li><li>Intercompany &amp; allocations</li><li>Liabilities control</li><li>External audit</li><li>Controls testing</li></ul>
+      </article>
+      <article class="card reveal spot">
+        <div class="card-head"><div class="el"><span class="z mono">04</span><svg class="ic ic-er" viewBox="0 0 32 32"><g class="g1"><circle cx="12" cy="13" r="4"/><path d="M12 5v3M12 18v3M4 13h3M17 13h3M6.3 7.3l2.1 2.1M15.6 16.6l2.1 2.1M6.3 18.7l2.1-2.1M15.6 9.4l2.1-2.1"/></g><g class="g2"><circle cx="22.5" cy="22.5" r="2.6"/><path d="M22.5 17.5v2M22.5 25.5v2M17.5 22.5h2M25.5 22.5h2"/></g></svg></div><h3>ERPs</h3></div>
+        <ul class="chips"><li>Oracle / NetSuite</li><li>SAP Business One</li><li>Microsoft Dynamics NAV</li><li>Benner</li><li>Domínio</li></ul>
+      </article>
+      <article class="card reveal spot wide ai">
+        <div class="card-head"><div class="el"><span class="z mono">05</span><svg class="ic ic-ai" viewBox="0 0 32 32"><path class="spark s1" d="M14 4c.9 5.2 3.1 7.4 8.3 8.3-5.2.9-7.4 3.1-8.3 8.3-.9-5.2-3.1-7.4-8.3-8.3 5.2-.9 7.4-3.1 8.3-8.3z"/><path class="spark s2" d="M24 18c.5 2.6 1.4 3.5 4 4-2.6.5-3.5 1.4-4 4-.5-2.6-1.4-3.5-4-4 2.6-.5 3.5-1.4 4-4z"/><circle class="orb" cx="16" cy="16" r="1.4"/></svg></div><h3><span lang="pt">Dados, automação e IA</span><span lang="en">Data, automation &amp; AI</span></h3></div>
+        <ul class="chips" lang="pt"><li>Excel Avançado (VBA)</li><li>Power BI</li><li>SQL</li><li>Python</li><li class="hot">IA generativa · Claude</li><li>Automação de rotinas</li><li>HTML · CSS · JS</li></ul>
+        <ul class="chips" lang="en"><li>Advanced Excel (VBA)</li><li>Power BI</li><li>SQL</li><li>Python</li><li class="hot">Generative AI · Claude</li><li>Process automation</li><li>HTML · CSS · JS</li></ul>
+        <div class="ai-term mono" aria-hidden="true"><span class="ai-p">claude ›</span> <span id="aiType"></span><span class="caret"></span><span class="ai-ok" id="aiOk">✓</span></div>
+        <p class="ai-note mono small"><span lang="pt">exemplos de uso no dia a dia</span><span lang="en">everyday use examples</span></p>
+      </article>
+    </div>
+  </div>
+</section>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2 id="i18n.title.skills">Skills</h2>
-            </button>
+<!-- TAX REFORM -->
+<section id="reforma" class="sec">
+  <div class="wrap">
+    <h2 class="sec-h reveal"><span class="num mono">03</span><span lang="pt">Reforma Tributária</span><span lang="en">Tax reform</span></h2>
+    <p class="contact-lead reveal"><span lang="pt">Como os tributos sobre o consumo mudam até 2033. Arraste a linha do tempo.</span><span lang="en">How Brazil's consumption taxes change through 2033. Drag the timeline.</span></p>
+    <div class="rf reveal" id="rf">
+      <div class="rf-top">
+        <b class="rf-year mono" id="rfYear">2026</b>
+        <p class="rf-txt" id="rfTxt"></p>
+      </div>
+      <input type="range" id="rfRange" min="2026" max="2033" step="1" value="2026" aria-label="Ano">
+      <div class="rf-ticks mono"><span>2026</span><span>2027</span><span>2028</span><span>2029</span><span>2030</span><span>2031</span><span>2032</span><span>2033</span></div>
+      <div class="rf-bars">
+        <div class="rf-row"><span class="rf-l mono">PIS / COFINS</span><span class="rf-bar"><i class="old" id="b1"></i></span><span class="rf-v mono" id="v1"></span></div>
+        <div class="rf-row"><span class="rf-l mono">CBS</span><span class="rf-bar"><i class="new" id="b2"></i></span><span class="rf-v mono" id="v2"></span></div>
+        <div class="rf-row"><span class="rf-l mono">ICMS / ISS</span><span class="rf-bar"><i class="old" id="b3"></i></span><span class="rf-v mono" id="v3"></span></div>
+        <div class="rf-row"><span class="rf-l mono">IBS</span><span class="rf-bar"><i class="new" id="b4"></i></span><span class="rf-v mono" id="v4"></span></div>
+      </div>
+      <p class="mono small rf-src"><span lang="pt">Base: EC 132/2023 e LC 214/2025. Barras indicam a participação de cada tributo na transição, de forma ilustrativa.</span><span lang="en">Based on Constitutional Amendment 132/2023 and Complementary Law 214/2025. Bars show each tax's share in the transition, for illustration.</span></p>
+    </div>
+  </div>
+</section>
 
-            <div class="content">
-                <div class="skills">
-                    <section class="fiscal">
-                        <h3 id="i18n.title.fiscalSkills">Fiscal &amp; Contábil:</h3>
-                        <ul id="profile.skills.fiscalSkills">
-                        </ul>
-                    </section>
+<!-- TIMELINE -->
+<section id="trajetoria" class="sec alt">
+  <div class="wrap">
+    <h2 class="sec-h reveal"><span class="num mono">04</span><span lang="pt">Trajetória</span><span lang="en">Background</span></h2>
+    <p class="hint mono small reveal"><span lang="pt">Clique em cada item para ver os detalhes</span><span lang="en">Click each item to see details</span></p>
+    <div class="tl-wrap" id="timeline"><span class="tl-line" aria-hidden="true"></span><span class="tl-fill" aria-hidden="true"></span><ol class="timeline">
+      <li class="acc reveal open">
+        <button class="acc-h" type="button" aria-expanded="true">
+          <span class="when mono"><span lang="pt">05/2025 – atual · experiência</span><span lang="en">05/2025 – present · experience</span></span>
+          <span class="acc-t"><span lang="pt">Assistente Contábil</span><span lang="en">Accounting Assistant</span> · Infios <span class="badge"><span lang="pt">atual</span><span lang="en">current</span></span></span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <p lang="pt">Tecnologia e otimização de supply chain (SaaS, grupo Körber).</p>
+          <p lang="en">Supply chain technology and optimization (SaaS, Körber Group).</p>
+          <ul class="ticks" lang="pt">
+            <li>Único ponto de suporte fiscal interno da operação brasileira, com apuração de 6 tributos (ICMS, ISS, PIS, COFINS, IRPJ, CSLL), incluindo DIFAL em operações interestaduais</li>
+            <li>Faturamento e lançamento de documentos de entrada (NF-e, NFS-e, CT-e, faturas e boletos) no NetSuite, com conformidade fiscal</li>
+            <li>Preparação e revisão de SPED Fiscal, EFD-Reinf, DCTF e DIRF, em interface com a assessoria tributária terceirizada</li>
+            <li>Controle do calendário fiscal e conciliação bancária e de faturamento, com relatórios do Simpliss Web (Prefeitura de Blumenau)</li>
+          </ul>
+          <ul class="ticks" lang="en">
+            <li>Sole in-house tax support for the Brazilian entity, assessing 6 taxes (ICMS, ISS, PIS, COFINS, IRPJ, CSLL), including interstate DIFAL</li>
+            <li>Billing and inbound document entries (e-invoices, freight documents, supplier invoices, payment slips) in NetSuite, ensuring tax compliance</li>
+            <li>Preparation and review of SPED Fiscal, EFD-Reinf, DCTF and DIRF, working with the outsourced tax advisory firm</li>
+            <li>Tax calendar control and bank and billing reconciliations, with reports from the municipal tax portal (Simpliss Web, Blumenau)</li>
+          </ul>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">03/2020 – 11/2024 · experiência</span><span lang="en">03/2020 – 11/2024 · experience</span></span>
+          <span class="acc-t"><span lang="pt">Assistente Contábil</span><span lang="en">Accounting Assistant</span> · Dräger</span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <p lang="pt">Tecnologia médica e de segurança.</p>
+          <p lang="en">Medical and safety technology.</p>
+          <ul class="ticks" lang="pt">
+            <li>Correção de divergências em contas patrimoniais, reduzindo em 15% o tempo médio de conciliação</li>
+            <li>Classificação de despesas e receitas no Oracle, com mais de 200 lançamentos por mês</li>
+            <li>Monitoramento de despesas intercompany e rateio de custos com afiliadas</li>
+            <li>Controle e regularização de notas fiscais pendentes, agilizando o fechamento mensal</li>
+            <li>Alinhamento entre Facilities, Financeiro e RH no registro de multas e seguros, reduzindo retrabalho</li>
+          </ul>
+          <ul class="ticks" lang="en">
+            <li>Corrected balance sheet discrepancies, cutting average reconciliation time by 15%</li>
+            <li>Classified expenses and revenues in Oracle, over 200 journal entries per month</li>
+            <li>Monitored intercompany expenses and cost allocations with affiliates</li>
+            <li>Controlled and cleared outstanding supplier invoices, speeding up month-end close</li>
+            <li>Aligned Facilities, Finance and HR on fines and insurance records, reducing rework</li>
+          </ul>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">08/2015 – 02/2020 · experiência</span><span lang="en">08/2015 – 02/2020 · experience</span></span>
+          <span class="acc-t"><span lang="pt">Assistente de Auditoria</span><span lang="en">Audit Assistant</span> · PwC Brasil</span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <p lang="pt">Auditoria e asseguração para clientes de vários setores.</p>
+          <p lang="en">Audit and assurance for clients across industries.</p>
+          <ul class="ticks" lang="pt">
+            <li>Validação de lançamentos contábeis em auditorias externas, com detecção de inconsistências e duplicidades</li>
+            <li>Testes de controle e testes substantivos, com foco na partida dobrada e nas normas contábeis</li>
+            <li>Revisão de contratos e relatórios financeiros</li>
+          </ul>
+          <ul class="ticks" lang="en">
+            <li>Validated accounting entries in external audits, detecting inconsistencies and duplicates</li>
+            <li>Controls testing and substantive procedures, focused on double-entry and accounting standards</li>
+            <li>Reviewed contracts and financial reports</li>
+          </ul>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">conclusão 12/2026 · pós-graduação</span><span lang="en">completion 12/2026 · postgraduate</span></span>
+          <span class="acc-t"><span lang="pt">Reforma Tributária – Prática Fiscal</span><span lang="en">Brazilian Tax Reform – Tax Practice</span> · Faculdade Brasileira de Contabilidade</span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <ul class="chips" lang="pt"><li>IBS</li><li>CBS</li><li>Imposto Seletivo</li><li>Transição 2026–2033</li><li>Não cumulatividade</li><li>Split payment</li><li>Documentos fiscais eletrônicos</li></ul>
+          <ul class="chips" lang="en"><li>IBS</li><li>CBS</li><li>Selective Tax</li><li>2026–2033 transition</li><li>Non-cumulative credits</li><li>Split payment</li><li>Electronic tax documents</li></ul>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">início 01/2027 · graduação</span><span lang="en">starting 01/2027 · bachelor's</span></span>
+          <span class="acc-t"><span lang="pt">Ciências Contábeis</span><span lang="en">Accounting</span></span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <p lang="pt">Graduação que complementa a prática fiscal e abre caminho para o registro no CRC.</p>
+          <p lang="en">Bachelor's degree that builds on hands-on tax practice and leads to CRC (Regional Accounting Council) licensure.</p>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">2014 – 2016 · formação</span><span lang="en">2014 – 2016 · education</span></span>
+          <span class="acc-t"><span lang="pt">Análise e Desenvolvimento de Sistemas</span><span lang="en">Systems Analysis and Development</span> · Estácio</span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <p lang="pt">Curso superior de tecnologia, base para a automação de rotinas contábeis e fiscais.</p>
+          <p lang="en">Associate degree in technology, the foundation for automating accounting and tax routines.</p>
+        </div></div>
+      </li>
+      <li class="acc reveal">
+        <button class="acc-h" type="button" aria-expanded="false">
+          <span class="when mono"><span lang="pt">certificações</span><span lang="en">certifications</span></span>
+          <span class="acc-t">Hashtag Treinamentos</span>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div class="acc-b"><div class="acc-in">
+          <ul class="chips" lang="pt"><li>Especialista em Banco de Dados SQL (2023)</li><li>Power BI Analyst</li><li>Python Developer</li></ul>
+          <ul class="chips" lang="en"><li>SQL Database Specialist (2023)</li><li>Power BI Analyst</li><li>Python Developer</li></ul>
+        </div></div>
+      </li>
+    </ol></div>
+  </div>
+</section>
 
-                    <section class="tools">
-                        <h3 id="i18n.title.hardSkills">Tecnologia &amp; Automação:</h3>
-                        <ul id="profile.skills.hardSkills">
-                        </ul>
-                    </section>
-                </div>
-            </div>
-        </section>
+<!-- CONTACT -->
+<section id="contato" class="sec contact">
+  <div class="wrap">
+    <h2 class="sec-h reveal"><span class="num mono">05</span><span lang="pt">Contato</span><span lang="en">Contact</span></h2>
+    <p class="contact-lead reveal"><span lang="pt">Aberto a oportunidades como Analista Contábil e Fiscal. Profissional PCD.</span><span lang="en">Open to Accounting and Tax Analyst opportunities. Professional with a disability (PCD).</span></p>
+    <div class="contact-grid stagger">
+      <div class="cc cc-mail spot">
+        <span class="cc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></span>
+        <span class="cc-l mono">E-mail</span>
+        <a class="cc-v" href="mailto:cristi4nolim4@gmail.com">cristi4nolim4@gmail.com</a>
+        <div class="cc-acts">
+          <a class="cc-btn" href="mailto:cristi4nolim4@gmail.com"><span lang="pt">Enviar e-mail</span><span lang="en">Send e-mail</span></a>
+          <button type="button" class="cc-btn ghost" id="copyMail" data-copy="cristi4nolim4@gmail.com"><span lang="pt">Copiar</span><span lang="en">Copy</span></button>
+        </div>
+      </div>
+      <a class="cc cc-wa spot" href="https://wa.me/5511962442288" target="_blank" rel="noopener">
+        <span class="cc-ic"><svg viewBox="0 0 24 24" class="fill"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></span>
+        <span class="cc-l mono">WhatsApp</span>
+        <span class="cc-v">+55 11 96244-2288</span>
+        <span class="cc-acts"><span class="cc-btn"><span lang="pt">Conversar</span><span lang="en">Chat</span></span></span>
+      </a>
+      <a class="cc cc-li spot" href="https://www.linkedin.com/in/cristiano-lima-5b67b930b/" target="_blank" rel="noopener">
+        <span class="cc-ic"><svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zM10 9.5h3.8v1.6h.06c.53-1 1.83-2 3.77-2 4.03 0 4.77 2.6 4.77 6v5.4h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.84 1.25-1.84 2.54v4.88H10z"/></svg></span>
+        <span class="cc-l mono">LinkedIn</span>
+        <span class="cc-v">Cristiano Lima</span>
+        <span class="cc-acts"><span class="cc-btn"><span lang="pt">Ver perfil</span><span lang="en">View profile</span></span></span>
+      </a>
+      <a class="cc cc-cv spot" href="assets/docs/CV_Cristiano_Lima_PT.pdf" target="_blank" rel="noopener" lang="pt">
+        <span class="cc-ic"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5"/></svg></span>
+        <span class="cc-l mono">Currículo</span>
+        <span class="cc-v">PDF · 1 página</span>
+        <span class="cc-acts"><span class="cc-btn">Baixar PDF</span></span>
+      </a>
+      <a class="cc cc-cv spot" href="assets/docs/CV_Cristiano_Lima_EN.pdf" target="_blank" rel="noopener" lang="en">
+        <span class="cc-ic"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5"/></svg></span>
+        <span class="cc-l mono">Résumé</span>
+        <span class="cc-v">PDF · 1 page</span>
+        <span class="cc-acts"><span class="cc-btn">Download PDF</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2 id="i18n.title.languages">Idiomas</h2>
-            </button>
+<footer class="foot">
+  <div class="wrap mono small">© 2026 Cristiano Lima · São Paulo – SP</div>
+</footer>
 
-            <div class="content">
-                <ul class="languages" id="profile.languages">
-                    <li>Carregando...</li>
-                </ul>
-            </div>
-        </section>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+  <div class="drawer-head">
+    <span class="mark-t">Cristiano Lima</span>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#sobre"><span class="mono">01</span><span lang="pt">Sobre</span><span lang="en">About</span></a>
+    <a href="#competencias"><span class="mono">02</span><span lang="pt">Competências</span><span lang="en">Skills</span></a>
+    <a href="#reforma"><span class="mono">03</span><span lang="pt">Reforma Tributária</span><span lang="en">Tax reform</span></a>
+    <a href="#trajetoria"><span class="mono">04</span><span lang="pt">Trajetória</span><span lang="en">Background</span></a>
+    <a href="#contato"><span class="mono">05</span><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn" href="https://wa.me/5511962442288" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn ghost" href="assets/docs/CV_Cristiano_Lima_PT.pdf" target="_blank" rel="noopener" lang="pt">Currículo (PDF)</a>
+    <a class="btn ghost" href="assets/docs/CV_Cristiano_Lima_EN.pdf" target="_blank" rel="noopener" lang="en">Résumé (PDF)</a>
+    <p class="mono small">Contábil · Fiscal · São Paulo – SP</p>
+  </div>
+</aside>
 
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2 id="i18n.title.education">Formação Acadêmica</h2>
-            </button>
+<a class="fab fab-wa" href="https://wa.me/5511962442288" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+<button class="fab fab-top" id="toTop" type="button" aria-label="Voltar ao topo">
+  <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="ring-bg"/><circle cx="24" cy="24" r="21" class="ring-fg" id="ringFg"/></svg>
+  <svg class="arrow-up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-            <div class="content">
-                <ul class="portfolio" id="profile.education">
-                    <li>Carregando...</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="acordeon">
-            <button class="trigger" type="button">
-                <h2 id="i18n.title.experience">Experiência Profissional</h2>
-            </button>
-
-            <div class="content">
-                <ul class="experience" id="profile.professionalExperience">
-                    <li>Carregando...</li>
-                </ul>
-            </div>
-        </section>
-
-        <footer>
-            <a class="laudo" href="https://drive.google.com/file/d/1VBo-BskZG9whhCznC4NV8Mh-3ss10FvF/view?usp=sharing" target="_blank">
-                <span id="i18n.laudo">Laudo Médico</span>
-                <img src="https://raw.githubusercontent.com/4criso/Cristiano/main/assets/img/bv.svg" alt="PCD Baixa Visão">
-            </a>
-        </footer>
-    </main>
-
-    <script src="assets/js/acordeon.js"></script>
-    <script src="assets/js/api.js"></script>
-    <script src="assets/js/main.js"></script>
+<script src="assets/script.js?v=2"></script>
 </body>
-
 </html>
